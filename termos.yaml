@@ -86,6 +86,7 @@ orgaos:
   - "conselho administrativo de recursos fiscais"
   - "ministério da fazenda/gabinete do ministro"
   - "secretaria extraordinária da reforma tributária"
+  - "ministério da fazenda"
 
 # Tipos de ato considerados normativos (sobem para nível médio)
 tipos_normativos:
