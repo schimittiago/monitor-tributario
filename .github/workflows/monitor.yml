@@ -4,6 +4,7 @@ on:
   schedule:
     # Horários em UTC (Brasília = UTC-3). Segunda a sexta.
     - cron: "40 9 * * 1-5"    # 06h40 — edição normal do dia
+    - cron: "17 14 * * 1-5"   # 11h17 — edição do dia, já liberada no INLABS
     - cron: "0 19 * * 1-5"    # 16h00 — pega edições extras
     - cron: "30 22 * * 1-5"   # 19h30 — extras publicadas no fim do dia
   workflow_dispatch:          # botão "Run workflow" para rodar na hora
