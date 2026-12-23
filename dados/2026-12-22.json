@@ -40,6 +40,52 @@
   "coletado_em": "2026-12-22T14:10-03:00"
  },
  {
+  "id": "52788839",
+  "secao": "DO1E",
+  "data_publicacao": "22/12/2026",
+  "edicao": "240-C",
+  "pagina": "6",
+  "tipo": "Resolução",
+  "orgao": "Ministério da Fazenda/Comitê Gestor do Simples Nacional",
+  "titulo": "RESOLUÇÃO CGSN Nº 199, DE 18 DE DEZEMBRO DE 2026",
+  "ementa": "Altera as Resoluções CGSN nº 140, de 22 de maio de 2018, e nº 196, de 16 de novembro de 2026, que dispõem sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6",
+  "resumo": "Altera as Resoluções CGSN nº 140, de 22 de maio de 2018, e nº 196, de 16 de novembro de 2026, que dispõem sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.",
+  "nivel": "alta",
+  "termos": [
+   "CBS",
+   "IBS",
+   "csll",
+   "documento fiscal",
+   "irpj",
+   "lei complementar nº 214",
+   "simples nacional"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-22T23:40-03:00"
+ },
+ {
+  "id": "52804284",
+  "secao": "DO1E",
+  "data_publicacao": "22/12/2026",
+  "edicao": "240-C",
+  "pagina": "8",
+  "tipo": "Portaria Conjunta",
+  "orgao": "Ministério da Fazenda/Secretaria do Tesouro Nacional",
+  "titulo": "PORTARIA CONJUNTA STN/RFB/MF Nº 18, DE 21 DE DEZEMBRO DE 2026",
+  "ementa": "Dispõe sobre a pré-autorização de pagamentos no Sistema Integrado de Administração Financeira do Governo Federal, no âmbito da reforma tributária do consumo.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=8",
+  "resumo": "Dispõe sobre a pré-autorização de pagamentos no Sistema Integrado de Administração Financeira do Governo Federal, no âmbito da reforma tributária do consumo.",
+  "nivel": "alta",
+  "termos": [
+   "lei complementar nº 214",
+   "reforma tributária",
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-22T23:40-03:00"
+ },
+ {
   "id": "52807762",
   "secao": "DO1E",
   "data_publicacao": "22/12/2026",
@@ -576,6 +622,25 @@
   ],
   "fonte": "DOU (INLABS)",
   "coletado_em": "2026-12-22T14:10-03:00"
+ },
+ {
+  "id": "52794918",
+  "secao": "DO1E",
+  "data_publicacao": "22/12/2026",
+  "edicao": "240-C",
+  "pagina": "14",
+  "tipo": "Instrução Normativa",
+  "orgao": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis",
+  "titulo": "Instrucao Normativa nA 15_003",
+  "ementa": "",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=14",
+  "resumo": "ANEXO II RELAÇÃO DAS SUBSTÂNCIAS HFC E SEUS RESPECTIVOS POTENCIAIS DE AQUECIMENTO GLOBAL (GWP) Tabela - GWP por Substância. GRUPO FLUIDO GWP* HFC HFC-134 1 100 HFC-134a 1 430 HFC-143 353 HFC-245fa 1 030 HFC-365mfc 794 HFC-227ea 3 220 HFC-236cb 1 340 HFC-236ea 1 370 HFC-236fa 9 810 HFC-245ca 693 HFC-43-10mee 1 640 HFC-32 675 HFC-125 3 500 HFC-143a 4 470 HFC-41 92 HFC-152 53 HFC-152a 124 HFC-23 14 8",
+  "nivel": "media",
+  "termos": [
+   "nota fiscal"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-22T23:40-03:00"
  },
  {
   "id": "52787623",
