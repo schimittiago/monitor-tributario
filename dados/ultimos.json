@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T13:49-03:00",
+ "atualizado_em": "2026-12-24T16:58-03:00",
  "atos": [
   {
    "id": "52687299",
@@ -4668,6 +4668,27 @@
    "data_iso": "2026-12-24"
   },
   {
+   "id": "52844401",
+   "secao": "DO1E",
+   "data_publicacao": "24/12/2026",
+   "edicao": "242-C",
+   "pagina": "18",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Gestão Corporativa/Coordenação-Geral de Tecnologia e Segurança da Informação",
+   "titulo": "PORTARIA COTEC Nº 350, DE 23 DE DEZEMBRO DE 2026",
+   "ementa": "Altera a Portaria Cotec nº 54, de 8 de junho de 2017, que dispõe sobre as formas e critérios de segurança da informação para o acesso a dados da Secretaria da Receita Federal do Brasil (RFB) por órgãos convenentes ou por órgãos e entidades da Administração Pública Federal direta, autárquica e fundacional.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=602&pagina=18",
+   "resumo": "Altera a Portaria Cotec nº 54, de 8 de junho de 2017, que dispõe sobre as formas e critérios de segurança da informação para o acesso a dados da Secretaria da Receita Federal do Brasil (RFB) por órgãos convenentes ou por órgãos e entidades da Administração Pública Federal direta, autárquica e fundacional.",
+   "nivel": "alta",
+   "termos": [
+    "lei complementar nº 214",
+    "tributari*"
+   ],
+   "fonte": "DOU (INLABS)",
+   "coletado_em": "2026-12-24T16:58-03:00",
+   "data_iso": "2026-12-24"
+  },
+  {
    "id": "52844898",
    "secao": "DO1",
    "data_publicacao": "24/12/2026",
@@ -4949,6 +4970,26 @@
    ],
    "fonte": "DOU (INLABS)",
    "coletado_em": "2026-12-24T13:49-03:00",
+   "data_iso": "2026-12-24"
+  },
+  {
+   "id": "52814877",
+   "secao": "DO1E",
+   "data_publicacao": "24/12/2026",
+   "edicao": "242-A",
+   "pagina": "26",
+   "tipo": "Instrução Normativa",
+   "orgao": "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Relações de Trabalho",
+   "titulo": "INSTRUÇÃO NORMATIVA SRT/MGI Nº 542, DE 22 DE DEZEMBRO DE 2026",
+   "ementa": "Altera a Orientação Normativa SRH n° 2, de 23 de fevereiro de 2011, e revoga o art. 5º da Instrução Normativa SGP/SEDGG/ME Nº 12, de 14 de março de 2022, que dispõem sobre as regras e procedimentos a serem adotados pelos órgãos setoriais e seccionais do Sistema de Pessoal Civil da Administração Federal - Sipec para a concessão, indenização, parcelamento, acerto e pagamento da remuneração de férias de Ministro de Estado e de servidor público da administração pública federal direta, autárquica e fundacional do Poder Executivo da União.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=600&pagina=26",
+   "resumo": "Altera a Orientação Normativa SRH n° 2, de 23 de fevereiro de 2011, e revoga o art. 5º da Instrução Normativa SGP/SEDGG/ME Nº 12, de 14 de março de 2022, que dispõem sobre as regras e procedimentos a serem adotados pelos órgãos setoriais e seccionais do Sistema de Pessoal Civil da Administração Federal - Sipec para a concessão, indenização, parcelamento, acerto e pagamento da remuneração de férias de Ministro de Estado e de servidor público da administração pública federal direta, autárquica e fundacional do Poder Executivo da União.",
+   "nivel": "media",
+   "termos": [
+    "parcelamento"
+   ],
+   "fonte": "DOU (INLABS)",
+   "coletado_em": "2026-12-24T16:58-03:00",
    "data_iso": "2026-12-24"
   },
   {
