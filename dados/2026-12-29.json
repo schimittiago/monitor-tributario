@@ -287,6 +287,25 @@
   "coletado_em": "2026-12-29T14:30-03:00"
  },
  {
+  "id": "52895114",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "1",
+  "tipo": "Lei",
+  "orgao": "Atos do Poder Legislativo",
+  "titulo": "LEI Nº 15.616, DE 29 DE DEZEMBRO DE 2026",
+  "ementa": "Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=1",
+  "resumo": "Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).",
+  "nivel": "media",
+  "termos": [
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T18:11-03:00"
+ },
+ {
   "id": "52873254",
   "secao": "DO1",
   "data_publicacao": "29/12/2026",
@@ -382,5 +401,24 @@
   ],
   "fonte": "DOU (INLABS)",
   "coletado_em": "2026-12-29T14:30-03:00"
+ },
+ {
+  "id": "52895117",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "4",
+  "tipo": "Mensagem",
+  "orgao": "Presidência da República/Despachos do Presidente da República",
+  "titulo": "DESPACHO DO PRESIDENTE DA REPÚBLICA",
+  "ementa": "",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=4",
+  "resumo": "DESPACHO DO PRESIDENTE DA REPÚBLICA MENSAGEM Nº 1.023, de 29 de dezembro de 2026 Senhor Presidente do Senado Federal, Comunico a Vossa Excelência que, nos termos previstos no § 1º do art. 66 da Constituição, decidi vetar parcialmente, por contrariedade ao interesse público, o Projeto de Lei nº 2.331, de 2022, que \"Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria ",
+  "nivel": "baixa",
+  "termos": [
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T18:11-03:00"
  }
 ]
