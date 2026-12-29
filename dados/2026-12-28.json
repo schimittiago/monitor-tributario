@@ -19,6 +19,44 @@
   "coletado_em": "2026-12-28T17:17-03:00"
  },
  {
+  "id": "52879608",
+  "secao": "DO1E",
+  "data_publicacao": "28/12/2026",
+  "edicao": "243-C",
+  "pagina": "6",
+  "tipo": "Portaria",
+  "orgao": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+  "titulo": "Portaria MPO NA 602 de 28 de dez",
+  "ementa": "",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=602&pagina=6",
+  "resumo": "ÓRGÃO: 28000 - Ministério do Desenvolvimento, Indústria, Comércio e Serviços UNIDADE: 28233 - Superintendência da Zona Franca de Manaus - SUFRAMA ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0032 Programa de Gestão e Manutenção do Poder Executivo 2",
+  "nivel": "alta",
+  "termos": [
+   "zona franca de manaus"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-28T23:08-03:00"
+ },
+ {
+  "id": "52879620",
+  "secao": "DO1E",
+  "data_publicacao": "28/12/2026",
+  "edicao": "243-C",
+  "pagina": "8",
+  "tipo": "Portaria",
+  "orgao": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+  "titulo": "Portaria MPO NA 602 de 28 de dez",
+  "ementa": "",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=602&pagina=8",
+  "resumo": "ÓRGÃO: 26000 - Ministério da Educação UNIDADE: 26378 - Complexo Hospitalar e de Saúde da Universidade Federal do Rio de Janeiro ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0032 Programa de Gestão e Manutenção do Poder Executivo 191.366 ATIVIDADES ",
+  "nivel": "alta",
+  "termos": [
+   "zona franca de manaus"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-28T23:08-03:00"
+ },
+ {
   "id": "52858039",
   "secao": "DO1",
   "data_publicacao": "28/12/2026",
@@ -276,5 +314,25 @@
   ],
   "fonte": "DOU (INLABS)",
   "coletado_em": "2026-12-28T17:17-03:00"
+ },
+ {
+  "id": "52840747",
+  "secao": "DO1E",
+  "data_publicacao": "28/12/2026",
+  "edicao": "243-C",
+  "pagina": "1",
+  "tipo": "Portaria",
+  "orgao": "Ministério de Minas e Energia/Gabinete do Ministro",
+  "titulo": "PORTARIA MME Nº 953, DE 23 DE DEZEMBRO DE 2026",
+  "ementa": "Altera a Portaria MME nº 884, de 19 de novembro de 2025, que dispõe sobre a remuneração da Empresa Brasileira de Administração de Petróleo e Gás Natural S.A. - Pré-Sal Petróleo S.A. - PPSA.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=602&pagina=1",
+  "resumo": "Altera a Portaria MME nº 884, de 19 de novembro de 2025, que dispõe sobre a remuneração da Empresa Brasileira de Administração de Petróleo e Gás Natural S.A. - Pré-Sal Petróleo S.A. - PPSA.",
+  "nivel": "baixa",
+  "termos": [
+   "nota fiscal",
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-28T23:08-03:00"
  }
 ]
