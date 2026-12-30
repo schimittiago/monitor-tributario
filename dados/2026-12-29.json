@@ -38,6 +38,85 @@
   "coletado_em": "2026-12-29T14:30-03:00"
  },
  {
+  "id": "52878476",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "19",
+  "tipo": "Resolução",
+  "orgao": "Ministério da Fazenda/Comitê Gestor do Simples Nacional",
+  "titulo": "RESOLUÇÃO CGSN Nº 200, DE 28 DE DEZEMBRO DE 2026",
+  "ementa": "Dispõe sobre a suspensão temporária da eficácia de dispositivos das Resoluções do Comitê Gestor do Simples Nacional - CGSN relativos à implementação da Reforma Tributária do Consumo.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=19",
+  "resumo": "Dispõe sobre a suspensão temporária da eficácia de dispositivos das Resoluções do Comitê Gestor do Simples Nacional - CGSN relativos à implementação da Reforma Tributária do Consumo.",
+  "nivel": "alta",
+  "termos": [
+   "CBS",
+   "IBS",
+   "cofins",
+   "ipi",
+   "lei complementar nº 214",
+   "pis/pasep",
+   "reforma tributária",
+   "simples nacional",
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T23:51-03:00"
+ },
+ {
+  "id": "52900370",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "20",
+  "tipo": "Ato",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+  "titulo": "ATO CONJUNTO RFB/CGIBS Nº 28, DE 29 DE DEZEMBRO DE 2026",
+  "ementa": "Estende ao período de 1º de janeiro a 28 de fevereiro de 2027 a aplicação do Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026, que regulamenta o Programa Nacional de Conformidade Tributária.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=20",
+  "resumo": "Estende ao período de 1º de janeiro a 28 de fevereiro de 2027 a aplicação do Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026, que regulamenta o Programa Nacional de Conformidade Tributária.",
+  "nivel": "alta",
+  "termos": [
+   "CBS",
+   "CGIBS",
+   "IBS",
+   "comitê gestor do imposto sobre bens e serviços",
+   "contribuição sobre bens e serviços",
+   "imposto sobre bens e serviços",
+   "lei complementar nº 214",
+   "lei complementar nº 227",
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T23:51-03:00"
+ },
+ {
+  "id": "52900364",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "20",
+  "tipo": "Ato",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+  "titulo": "ATO CONJUNTO RFB/CGIBS Nº 29, DE 29 DE DEZEMBRO DE 2026",
+  "ementa": "Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=20",
+  "resumo": "Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica.",
+  "nivel": "alta",
+  "termos": [
+   "CBS",
+   "CGIBS",
+   "IBS",
+   "comitê gestor do imposto sobre bens e serviços",
+   "imposto sobre bens e serviços",
+   "lei complementar nº 227",
+   "parcelamento"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T23:51-03:00"
+ },
+ {
   "id": "52881313",
   "secao": "DO1",
   "data_publicacao": "29/12/2026",
@@ -304,6 +383,66 @@
   ],
   "fonte": "DOU (INLABS)",
   "coletado_em": "2026-12-29T18:11-03:00"
+ },
+ {
+  "id": "52875701",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "20",
+  "tipo": "Ato Normativo",
+  "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+  "titulo": "ATO DECLARATÓRIO Nº 33, DE 28 DE DEZEMBRO DE 2026",
+  "ementa": "Ratifica Convênios ICMS aprovados na 203ª Reunião Ordinária do CONFAZ, realizada no dia 4.12.2026 e publicados no DOU de 9.12.2026.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=20",
+  "resumo": "Ratifica Convênios ICMS aprovados na 203ª Reunião Ordinária do CONFAZ, realizada no dia 4.12.2026 e publicados no DOU de 9.12.2026.",
+  "nivel": "media",
+  "termos": [
+   "convênio icms",
+   "icms",
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T23:51-03:00"
+ },
+ {
+  "id": "52881226",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "22",
+  "tipo": "Instrução Normativa",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+  "titulo": "INSTRUÇÃO NORMATIVA RFB Nº 2.357, DE 23 DE DEZEMBRO DE 2026",
+  "ementa": "Altera a Instrução Normativa RFB nº 2.110, de 17 de outubro de 2022, que dispõe sobre normas gerais de tributação previdenciária e de arrecadação das contribuições sociais destinadas à Previdência Social e das contribuições devidas a terceiros, administradas pela Secretaria Especial da Receita Federal do Brasil.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=22",
+  "resumo": "Altera a Instrução Normativa RFB nº 2.110, de 17 de outubro de 2022, que dispõe sobre normas gerais de tributação previdenciária e de arrecadação das contribuições sociais destinadas à Previdência Social e das contribuições devidas a terceiros, administradas pela Secretaria Especial da Receita Federal do Brasil.",
+  "nivel": "media",
+  "termos": [
+   "nota fiscal",
+   "solução de consulta"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T23:51-03:00"
+ },
+ {
+  "id": "52879530",
+  "secao": "DO1E",
+  "data_publicacao": "29/12/2026",
+  "edicao": "244-B",
+  "pagina": "21",
+  "tipo": "Portaria",
+  "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+  "titulo": "PORTARIA RFB Nº 775, DE 22 DE DEZEMBRO DE 2026",
+  "ementa": "Dispõe sobre programa de autorregularização para o cumprimento dos requisitos e das condições previstos para os convênios firmados entre a União, por intermédio da Secretaria Especial da Receita Federal do Brasil, e o Distrito Federal e municípios, relativos à fiscalização e à cobrança do Imposto sobre a Propriedade Territorial Rural.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=601&pagina=21",
+  "resumo": "Dispõe sobre programa de autorregularização para o cumprimento dos requisitos e das condições previstos para os convênios firmados entre a União, por intermédio da Secretaria Especial da Receita Federal do Brasil, e o Distrito Federal e municípios, relativos à fiscalização e à cobrança do Imposto sobre a Propriedade Territorial Rural.",
+  "nivel": "media",
+  "termos": [
+   "tributari*"
+  ],
+  "fonte": "DOU (INLABS)",
+  "coletado_em": "2026-12-29T23:51-03:00"
  },
  {
   "id": "52873254",
